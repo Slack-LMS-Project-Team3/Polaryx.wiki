@@ -7,3 +7,6 @@
 
 ***
 ## CI-CD
+
+#### Error: '<변수>' is defined but never used.  @typescript-eslint/no-unused-vars
+-> 선언은 해놓고 안쓰면 나오는 에러. 아직 안쓰면 선언 ㄴㄴ.
