@@ -27,3 +27,7 @@ const eslintConfig = [
 
 ### Error: React Hook "useState" is called in function "<어떤 변수 or 함수 이름>" that is neither a React function component nor a custom React Hook function. React component names must start with an uppercase letter. React Hook names must start with the word "use".  react-hooks/rules-of-hooks
 -> React component 들의 이름은 무조건 대문자로 시작해야 됨.
+
+### Type error: Layout "app/client/workspaceId/layout.tsx" does not match the required types of a Next.js Layout.
+20.86   "OpenProfile" is not a valid Layout export field.
+-> 
