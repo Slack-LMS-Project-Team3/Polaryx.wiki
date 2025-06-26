@@ -28,6 +28,5 @@ const eslintConfig = [
 ### Error: React Hook "useState" is called in function "<어떤 변수 or 함수 이름>" that is neither a React function component nor a custom React Hook function. React component names must start with an uppercase letter. React Hook names must start with the word "use".  react-hooks/rules-of-hooks
 -> React component 들의 이름은 무조건 대문자로 시작해야 됨.
 
-### Type error: Layout "app/client/workspaceId/layout.tsx" does not match the required types of a Next.js Layout.
-20.86   "OpenProfile" is not a valid Layout export field.
--> 
+### Type error: Layout "<파일경로>/layout.tsx" does not match the required types of a Next.js Layout. "<어떤 변수 or 함수 이름>" is not a valid Layout export field.
+-> layout.tsx 파일은 오직 default export로 레이아웃 컴포넌트만 내보내야 하고, 그 외의 export는 허용되지 않아 별도의 파일로 분리.
