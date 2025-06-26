@@ -11,5 +11,17 @@
 #### Error: '<변수>' is defined but never used.  @typescript-eslint/no-unused-vars
 -> 선언은 해놓고 안쓰면 나오는 에러. 아직 안쓰면 선언 ㄴㄴ.
 
+**/FE/eslint.config.mjs 파일 수정으로 해결**
+```
+const eslintConfig = [
+  ...compat.extends("next/core-web-vitals", "next/typescript"),
+  {
+    rules: {
+      "@typescript-eslint/no-unused-vars": "off"
+    },
+  },
+];
+```
+
 #### Error: React Hook "useState" is called in function "<어떤 변수 or 함수 이름>" that is neither a React function component nor a custom React Hook function. React component names must start with an uppercase letter. React Hook names must start with the word "use".  react-hooks/rules-of-hooks
 -> React component 들의 이름은 무조건 대문자로 시작해야 됨.
