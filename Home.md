@@ -11,15 +11,17 @@
 ### Error: '<변수>' is defined but never used.  @typescript-eslint/no-unused-vars
 -> 선언은 해놓고 안쓰면 나오는 에러. 아직 안쓰면 선언 ㄴㄴ.
 
-**/FE/eslint.config.mjs 파일 수정으로 해결**
+- **/FE/eslint.config.mjs 파일 수정으로 해결**
 ```
 const eslintConfig = [
   ...compat.extends("next/core-web-vitals", "next/typescript"),
+  ////////////////// 추가 //////////////////
   {
     rules: {
       "@typescript-eslint/no-unused-vars": "off"
     },
   },
+  ////////////////// 추가 //////////////////
 ];
 ```
 
