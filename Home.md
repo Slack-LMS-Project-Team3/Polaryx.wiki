@@ -32,4 +32,4 @@ const eslintConfig = [
 -> layout.tsx 파일은 오직 default export로 레이아웃 컴포넌트만 내보내야 하고, 그 외의 export는 허용되지 않아 별도의 파일로 분리.
 
 ### Error response from daemon: a prune operation is already running
-->
+-> 여러 PR이 동시에 실행 시 이 에러가 발생했다면 다시 돌리기. (Docker 데몬이 동시에 두 개 이상의  prune 작업을 실행할 때 발생하는 오류)
