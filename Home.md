@@ -30,3 +30,6 @@ const eslintConfig = [
 
 ### Type error: Layout "<파일경로>/layout.tsx" does not match the required types of a Next.js Layout. "<어떤 변수 or 함수 이름>" is not a valid Layout export field.
 -> layout.tsx 파일은 오직 default export로 레이아웃 컴포넌트만 내보내야 하고, 그 외의 export는 허용되지 않아 별도의 파일로 분리.
+
+### Error response from daemon: a prune operation is already running
+->
