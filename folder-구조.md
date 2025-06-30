@@ -7,6 +7,7 @@ hooks : 커스텀 훅
 store : 전역 상태 저장소
 utils : 날짜 및 시간 포맷 등에 사용될 유틸 함수
 
+`
 app/
 ├── page.tsx
 ├── layout.tsx
@@ -61,3 +62,4 @@ store/
 
 utils/
 ├── date.ts # 날짜 및 시간 format
+`
