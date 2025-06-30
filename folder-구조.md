@@ -1,6 +1,6 @@
 ## FE 프로젝트 구조<br/>
 app : Next.js route 및 layout 정의<br/>
-apis : api가 중복 선언되는 것과 재사용성을 높이기 위해 api를 한곳에서 관리하기 위함.<br/>
+apis : 공통 fetch wrapper(api가 중복 선언되는 것과 재사용성을 높이기 위해 api를 한곳에서 관리하기 위함).<br/>
 auth : 인증 상태 관리<br/>
 components : 재사용 가능한 UI 컴포넌트 모음<br/>
 hooks : 커스텀 훅<br/>
