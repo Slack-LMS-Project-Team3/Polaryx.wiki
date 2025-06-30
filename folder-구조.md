@@ -1,5 +1,3 @@
-
-***
 ## FE 프로젝트 구조
 app : Next.js route 및 layout 정의
 apis : api가 중복 선언되는 것과 재사용성을 높이기 위해 api를 한곳에서 관리하기 위함.
