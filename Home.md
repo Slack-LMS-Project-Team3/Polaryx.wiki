@@ -7,8 +7,6 @@
 **폴더별 역할
 <html>
 <body>
-<html>
-<body>
 <!--StartFragment--><html><head></head><body>
 폴더 경로 | 역할 (DDD 기준) | 설명
 -- | -- | --
@@ -20,7 +18,6 @@ service/ | 애플리케이션 계층 (Application Layer) | 유스케이스/시�
 </body></html><!--EndFragment-->
 </body>
 </html>
-
 
 
 ***
