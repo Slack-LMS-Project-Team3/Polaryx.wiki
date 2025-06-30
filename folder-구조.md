@@ -1,0 +1,63 @@
+## FE 프로젝트 구조
+app : Next.js route 및 layout 정의
+apis : api가 중복 선언되는 것과 재사용성을 높이기 위해 api를 한곳에서 관리하기 위함.
+auth : 인증 상태 관리
+components : 재사용 가능한 UI 컴포넌트 모음
+hooks : 커스텀 훅
+store : 전역 상태 저장소
+utils : 날짜 및 시간 포맷 등에 사용될 유틸 함수
+
+app/
+├── page.tsx
+├── layout.tsx
+├── global.css
+├── [workspaceId]/
+│   ├── layout.tsx                  # 최상단바, 사이드바, 탭, 프로필 등
+│   ├── @sidebar/
+│   │   └── page.tsx
+│   ├── @profile/
+│   │   ├── page.tsx
+│   │   └── [tabId]/
+│   │       ├── layout.tsx          # tab 헤더, 메시지, 채팅 입력창 포함
+│   │       ├── @tabHeader/
+│   │       │   └── page.tsx
+│   │       ├── @messageArea/
+│   │       │   └── page.tsx
+│   │       └── @chatArea/
+│   │           └── page.tsx
+│   └── admin/
+│       ├── 회원 관리/
+│       │   └── page.tsx
+│       ├── 그룹 관리/
+│       │   └── page.tsx
+│       └── 역할 관리/
+│           └── page.tsx
+│
+apis/                  # 공통 fetch wrapper
+├── message.ts
+
+auth/
+├── login.ts # 로그인 기능
+└── storage.ts # 토큰 관리
+
+components/
+├── chat-text-area/ # 채팅 입력창
+│   ├── tiptap.tsx
+│   ├── toolbar.tsx
+│   └── styles.scss
+├── tiptap-icons/
+│   └── ...icons.tsx
+└── ui/
+    └── ...shadcn-ui
+
+hooks/
+├── useMobile.ts # 자주 쓰는 동작을 커스텀하여 만든 hook.
+
+public/
+└── ...images # 정적 file
+
+store/
+└── channelStore.ts # 전역 상태 관리
+
+utils/
+├── date.ts # 날짜 및 시간 format
