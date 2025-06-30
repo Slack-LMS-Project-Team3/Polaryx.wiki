@@ -7,13 +7,20 @@
 **폴더별 역할
 <html>
 <body>
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+폴더 경로 | 역할 (DDD 기준) | 설명
+-- | -- | --
+domain/ | 도메인 계층 (Domain Layer) | 비즈니스 규칙을 담는 핵심 계층. 엔티티, 밸류 오브젝트, 도메인 서비스 등이 위치. 실제 비즈니스 의도가 구현되는 곳
+schema/ | 인터페이스 계층의 DTO | 외부와 데이터 교환을 위한 순수 구조체. UI나 API 요청/응답을 위한 자료구조 (입출력 전용)
+router/ | 인터페이스 계층 (Interface Layer) | 클라이언트와 직접 통신하는 Web API. 요청을 받아 application/service 계층으로 위임
+service/ | 애플리케이션 계층 (Application Layer) | 유스케이스/시나리오를 정의하고 도메인 객체들을 조합. 트랜잭션 단위도 여기서 담당
 
-폴더 경로 | 역할 | 이찬석 기준 대응 | 설명
--- | -- | -- | --
-domain/ |  모델(Model) | Entity | DB 테이블 구조를 반영한 모델 정의.
-schema/ |  DTO 정의 | DTO / Request, Response 객체 | FastAPI에서 API 요청(Request)이나 응답(Response)에 사용하는 Pydantic 기반 모델 정의
-router/|  API 엔드포인트 | Controller / RestController | 실제 URL path와 메서드를 정의하고 클라이언트 요청을 받는 레이어
-service/|  비즈니스 로직 | Service | 도메인 로직 처리, DB와 상호작용하는 구체 로직 (예: 조회, 수정, 삭제) 담당
+</body></html><!--EndFragment-->
+</body>
+</html>
+
 
 
 ***
