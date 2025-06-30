@@ -7,7 +7,7 @@
 **폴더별 역할
 <html>
 <body>
-<!--StartFragment--><html><head></head><body>
+
 폴더 경로 | 역할 (DDD 기준) | 설명
 -- | -- | --
 domain/ | 도메인 계층 (Domain Layer) | 비즈니스 규칙을 담는 핵심 계층. 엔티티, 밸류 오브젝트, 도메인 서비스 등이 위치. 실제 비즈니스 의도가 구현되는 곳
@@ -15,10 +15,9 @@ schema/ | 인터페이스 계층의 DTO | 외부와 데이터 교환을 위한 �
 router/ | 인터페이스 계층 (Interface Layer) | 클라이언트와 직접 통신하는 Web API. 요청을 받아 application/service 계층으로 위임
 service/ | 애플리케이션 계층 (Application Layer) | 유스케이스/시나리오를 정의하고 도메인 객체들을 조합. 트랜잭션 단위도 여기서 담당
 
-</body></html><!--EndFragment-->
+
 </body>
 </html>
-
 
 ***
 ## CI-CD
